@@ -188,6 +188,42 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* TEMPLE INTERIOR SECTION */}
+      <section className="bg-stone-50 py-24">
+        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+          <div>
+            <img
+              src="/images/temple-interior.jpg"
+              alt="Temple Interior Sandstone Work"
+              className="rounded-2xl shadow-2xl w-full h-[600px] object-cover"
+            />
+          </div>
+
+          <div>
+            <p className="uppercase tracking-[3px] text-[#9d6535] font-semibold mb-4">
+              Interior Craftsmanship
+            </p>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+              Handcrafted Temple Interior In Sandstone
+            </h2>
+
+            <p className="text-lg text-stone-700 leading-relaxed mb-6">
+              Detailed sandstone carvings, ornamental pillars, traditional
+              ceiling patterns, handcrafted wall panels, and spiritual interior
+              architecture designed with precision and authenticity.
+            </p>
+
+            <ul className="space-y-3 text-stone-700 text-lg">
+              <li>• Traditional temple stone craftsmanship</li>
+              <li>• Premium sandstone carving details</li>
+              <li>• Decorative pillars and wall panels</li>
+              <li>• Authentic handcrafted finish</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* WHY CHOOSE US */}
       <section className="bg-stone-100 py-24">
         <div className="max-w-7xl mx-auto px-6 text-center">
